@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magic Number</title>
+    <script src="interatividade.js" defer></script>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <main>
+        <div>
+            <h1>Magic Number</h1>
+            <h2>Neste jogo você terá que advinhar o número secreto entre 1 e 100. Você tem 10 tentativas ou o jogo acaba.</h2>
+
+            <label for="chutar">Faça sua aposta: </label>
+            <input type="number" id="chutar" placeholder="Faça sua aposta.">
+            <button  type="button" onclick="verificaChute()">Chutar</button>
+
+            <p id="tentativas"></p>
+            <p id="dicas"></p>
+
+        </div>
+    </main>
+    
+</body>
+</html>

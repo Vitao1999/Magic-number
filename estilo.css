@@ -1,0 +1,35 @@
+body  {
+background-color: rgb(27, 27, 27);
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 100px;
+}
+div {
+  color: rgb(238, 240, 240);
+    background-color: rgba(0, 0, 0, 0.926);
+    text-align: center;
+    width: 500px; /* Largura do conteúdo */
+      height: 300px; /* Altura do conteúdo */
+      padding: 60px; /* Espaço interno de 20px em volta do conteúdo */
+      border: 1px solid blue; /* Borda de 5px de espessura, sólida e azul */
+      margin: 25px;
+}
+button {
+  background-color: rgb(69, 69, 69);
+}
+input {
+  text-align: center;
+  }
+  button:hover {
+    background-color: darkblue;
+  }
+.btn-restart:hover {
+  background-color: red;
+}
+#dicas {
+  color: brown;
+}
+#tentativas {
+  color: blue;
+}
